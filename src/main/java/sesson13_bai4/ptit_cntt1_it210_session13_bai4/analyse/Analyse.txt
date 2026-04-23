@@ -1,0 +1,12 @@
+A. HQL (Hibernate Query Language)
+HQL là ngôn ngữ truy vấn hướng đối tượng. Nó trông rất giống SQL nhưng thay vì truy vấn vào Bảng/Cột, nó truy vấn vào Class/Property.
+
+Ưu điểm: Độc lập với hệ quản trị CSDL (Database Independence). Bạn đổi từ MySQL sang Oracle thì HQL vẫn giữ nguyên, Hibernate sẽ tự dịch sang SQL tương ứng.
+Đặc điểm: Phân biệt chữ hoa chữ thường với tên Class (Ví dụ: Drug khác drug).
+
+
+B. Native Query (Truy vấn thuần túy)
+Native Query là câu lệnh SQL thực thụ mà bạn vẫn hay viết trong MySQL Workbench hay SQL Server.
+
+Ưu điểm: Cho phép bạn tận dụng những tính năng đặc thù (Stored Procedure, hàm riêng) của một loại Database cụ thể mà HQL không hỗ trợ.
+Nhược điểm: Mất tính linh hoạt. Nếu đổi Database, bạn có thể phải viết lại câu lệnh.
